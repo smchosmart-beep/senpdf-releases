@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/00bb077c-6d5f-4a44-9519-0bbfaa0115cf
-
 # 쎈PDF 내려받기
 
 교사를 위한 오프라인 PDF 정리 도구 **쎈PDF**의 설치 파일과 업데이트를 배포하는 곳입니다.
@@ -9,11 +5,11 @@ https://github.com/user-attachments/assets/00bb077c-6d5f-4a44-9519-0bbfaa0115cf
 👉 **[최신 버전 받기](https://github.com/smchosmart-beep/senpdf-releases/releases/latest)**
 
 ## 사용 안내 영상
-기능 소개와 **이메일 인증 방법**을 1분 40초로 정리했습니다. 아래 그림이 자동으로 재생되며, 끝나면 처음부터 다시 나옵니다.
+기능 소개와 **이메일 인증 방법**을 1분 40초로 정리했습니다.
 
-![쎈PDF 안내 영상: 기능 소개와 이메일 인증 방법](guide/ssenpdf-guide.gif)
+https://github.com/user-attachments/assets/00bb077c-6d5f-4a44-9519-0bbfaa0115cf
 
-또렷한 화질로 보거나 멈춰 가며 보려면 [영상 파일(MP4, 4MB)을 내려받아](https://github.com/smchosmart-beep/senpdf-releases/raw/main/guide/ssenpdf-guide.mp4) 보세요.
+재생이 안 되면 [영상 파일(MP4, 4MB)을 내려받아](https://github.com/smchosmart-beep/senpdf-releases/raw/main/guide/ssenpdf-guide.mp4) 보세요.
 
 이메일 인증 순서:
 1. 쎈PDF 오른쪽 위 이용권 단추를 누릅니다.
