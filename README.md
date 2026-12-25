@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/00bb077c-6d5f-4a44-9519-0bbfaa0115cf
+
 # 쎈PDF 내려받기
 
 교사를 위한 오프라인 PDF 정리 도구 **쎈PDF**의 설치 파일과 업데이트를 배포하는 곳입니다.
