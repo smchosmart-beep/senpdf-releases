@@ -4,6 +4,18 @@
 
 👉 **[최신 버전 받기](https://github.com/smchosmart-beep/senpdf-releases/releases/latest)**
 
+## 사용 안내 영상
+기능 소개와 **이메일 인증 방법**을 1분 40초로 정리했습니다. 그림을 누르면 영상이 열립니다.
+
+[![쎈PDF 안내 영상 보기](guide/ssenpdf-guide.jpg)](https://github.com/smchosmart-beep/senpdf-releases/blob/main/guide/ssenpdf-guide.mp4)
+
+이메일 인증 순서:
+1. 쎈PDF 오른쪽 위 이용권 단추를 누릅니다.
+2. `@senedu.kr` 메일 주소를 쓰고 [인증번호 받기]를 누릅니다.
+3. [senedu.kr](https://senedu.kr)에 교사로 로그인해 **센스쿨메일**에서 인증번호 6자리를 확인합니다(10분 안에 입력).
+4. 쎈PDF로 돌아와 숫자를 넣고 [인증하고 PC 등록]을 누릅니다.
+
+## 내려받을 파일
 | 파일 | 언제 받나요 |
 |---|---|
 | `SenPDF-Setup-x.y.z-x64.exe` | 처음 설치하는 PC (전체 설치본, 약 100MB) |
